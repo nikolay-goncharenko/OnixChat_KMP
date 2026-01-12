@@ -1,0 +1,67 @@
+# --- IDE caches & Temporary files ---
+.idea/
+.idea/assetWizardSettings.xml
+.idea/modules.xml
+.idea/workspace.xml
+.idea/navEditor.xml
+*.iml
+*.ipr
+*.iws
+.navigation/
+out/
+captures/
+.externalNativeBuild/
+.cxx/
+.DS_Store
+*.log
+*.tmp
+*.swp
+*~
+
+# --- Kotlin Multiplatform & Gradle ---
+.gradle/
+build/
+**/build/
+!src/**/build/
+.kotlin/
+.gradletasknamecache
+local.properties
+
+# Leave Gradle Wrapper for CI/CD
+!gradle/wrapper/gradle-wrapper.jar
+!gradle/wrapper/gradle-wrapper.properties
+
+# --- Android Artifacts ---
+*.apk
+*.ap_
+*.aab
+output.json
+*.jks
+*.keystore
+
+# --- iOS & Xcode ---
+iosApp/build/
+iosApp/DerivedData/
+composeApp/build/
+.kotlin/konan/
+.kotlin/compose/
+.LSOverride
+*.lock
+
+# Ignore user settings, but leave the project structure
+xcuserdata/
+*.xcuserstate
+*.xcscmblueprint
+*.xccheckout
+*.xcodeproj/*
+!*.xcodeproj/project.pbxproj
+!*.xcodeproj/xcshareddata/
+!*.xcworkspace/contents.xcworkspacedata
+
+# --- Libraries & Dependencies ---
+node_modules/
+Pods/
+
+# --- Конфиденциальные данные ---
+# **/google-services.json
+# **/GoogleService-Info.plist
